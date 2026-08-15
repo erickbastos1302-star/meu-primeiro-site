@@ -1,1 +1,17 @@
- 
+body {
+    background-color: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 100px;
+}
+
+h1 {
+    color: #00ff88;
+    font-size: 40px;
+}
+
+p {
+    color: #ccc;
+    font-size: 20px;
+}
